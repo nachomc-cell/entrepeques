@@ -65,7 +65,7 @@ export default function Servicios() {
               height: "220px",
             }}
           >
-            <img src="/babysitting.png" alt="Babysitting" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 73%" }} />
+            <img src="/babysitting.webp" alt="Babysitting" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 73%" }} />
           </div>
         </div>
 

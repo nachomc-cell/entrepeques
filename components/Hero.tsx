@@ -19,7 +19,7 @@ export default function Hero() {
     <section id="hero-section"
       style={{
         height: "100vh",
-        backgroundImage: "url('/foto_inicio.png')",
+        backgroundImage: "url('/foto_inicio.webp')",
         backgroundSize: "cover",
         backgroundPosition: "center 30%",
         display: "flex",
