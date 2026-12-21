@@ -85,7 +85,7 @@ export default function Contacto() {
             <label style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 600, fontSize: "0.95rem", color: "#333", display: "block", marginBottom: "8px" }}>
               Servicio
             </label>
-            {["Babysitting", "Organización de cumpleaños", "Clases Particulares"].map((s) => (
+            {["Babysitting", "Organización de cumpleaños"].map((s) => (
               <div
                 key={s}
                 onClick={() => { setServicio(s); setPack(""); }}

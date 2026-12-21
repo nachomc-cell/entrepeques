@@ -47,14 +47,13 @@ export default function Servicios() {
             </h3>
             <p
               style={{
-              fontFamily: "'Quicksand', sans-serif",
-              fontWeight: 500,
-              fontSize: "1rem",
-              lineHeight: 1.8,
-              color: "#222",
-              textAlign: "justify",
- 
-            }}
+                fontFamily: "'Quicksand', sans-serif",
+                fontWeight: 500,
+                fontSize: "1rem",
+                lineHeight: 1.8,
+                color: "#222",
+                textAlign: "justify",
+              }}
             >
               Los padres también necesitan tiempo para ellos, por eso ofrecemos este servicio para permitir a los padres salir a cenar una noche.
             </p>
@@ -66,7 +65,7 @@ export default function Servicios() {
               height: "220px",
             }}
           >
-                        <img src="/babysitting.png" alt="Babysitting" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 73%" }} />
+            <img src="/babysitting.png" alt="Babysitting" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 73%" }} />
           </div>
         </div>
 
@@ -102,7 +101,6 @@ export default function Servicios() {
                 lineHeight: 1.8,
                 color: "#222",
                 textAlign: "justify",
-   
                 maxWidth: "700px",
                 margin: "0 auto 36px",
               }}
@@ -203,70 +201,6 @@ export default function Servicios() {
           </div>
         </div>
 
-        {/* CLASES PARTICULARES */}
-                {/* CLASES PARTICULARES */}
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "1fr 1fr",
-            gap: "48px",
-            alignItems: "start",
-            marginTop: "20px",
-          }}
-          className="service-grid"
-        >
-          {/* Foto izquierda */}
-          <div
-            style={{
-              borderRadius: "16px",
-              overflow: "hidden",
-              minHeight: "380px",
-            }}
-          >
-            <img src="/clases_particulares.png" alt="Clases particulares" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 30%" }} />
-          </div>
-
-          {/* Texto derecha */}
-          <div>
-            <h3
-              style={{
-                fontFamily: "'MoreSugar', cursive",
-                fontSize: "1.8rem",
-                fontWeight: 400,
-                marginBottom: "20px",
-                color: "#efd57a",
-              }}
-            >
-              Clases particulares
-            </h3>
-            <p
-              style={{
-                fontFamily: "'Quicksand', sans-serif",
-                fontWeight: 500,
-                fontSize: "1rem",
-                lineHeight: 1.8,
-                color: "#222",
-                textAlign: "justify",
-                marginBottom: "20px",
-              }}
-            >
-              Al tener estudiantes del cole con experiencia en las asignaturas, esto permite conocer las técnicas de cada asignatura y profesor con mayor profundidad.
-            </p>
-            <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "1rem", color: "#222", marginBottom: "8px" }}>
-              Las asignaturas incluidas son:
-            </p>
-            <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "1rem", color: "#222", lineHeight: 2 }}>
-              -Maths<br />
-              -Social/natural science<br />
-              -Lengua castellana<br />
-              -English. Con alumnos con certificados B2 y C1.<br />
-              -y muchas más...
-            </p>
-            <p style={{ marginTop: "20px", fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "1rem", color: "#222", textAlign: "justify" }}>
-              Contamos con monitores con titulo de conservatorio que impartiran refuerzo de lenguaje musical y piano.
-            </p>
-          </div>
-        </div>
       </div>
     </section>
   );
