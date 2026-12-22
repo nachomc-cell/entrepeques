@@ -76,7 +76,7 @@ export default function Contacto() {
           Solicitar presupuesto
         </a>
         <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "0.8rem", color: "#666", margin: "14px 0 44px" }}>
-          Al rellenar el formulario aceptas nuestra <a href="/privacidad" style={{ color: "#6a8cb8" }}>política de privacidad</a>.
+             
         </p>
 
         {/* Otras vías de contacto */}
