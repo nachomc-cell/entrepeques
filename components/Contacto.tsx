@@ -57,7 +57,7 @@ export default function Contacto() {
 
         {/* Botón al formulario de Google */}
         <a
-          href="https://forms.gle/kKab38ijZJDmqUXt7"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSc-Yk_OfD4Ewbktj3LyKuzKpt2WC91FmexwmtAgXKLo0bVX2g/viewform?usp=header"
           target="_blank"
           rel="noopener noreferrer"
           style={{
