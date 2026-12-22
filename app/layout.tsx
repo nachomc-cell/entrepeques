@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import CookieBanner from "@/components/CookieBanner";
+import AnalyticsConsent from "@/components/AnalyticsConsent";
 
 export const metadata: Metadata = {
   title: "Entre Peques",
@@ -16,7 +18,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es">
-      <body>{children}</body>
+      <body>
+        {children}
+        <CookieBanner />
+        <AnalyticsConsent />
+      </body>
     </html>
   );
 }

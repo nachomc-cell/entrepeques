@@ -181,6 +181,10 @@ export default function Contacto() {
             />
           </div>
 
+          <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "0.8rem", color: "#666", textAlign: "center", margin: 0 }}>
+            Al solicitar presupuesto aceptas nuestra <a href="/privacidad" style={{ color: "#6a8cb8" }}>política de privacidad</a>.
+          </p>
+
           {/* Botón */}
           <button
             onClick={handleWhatsApp}

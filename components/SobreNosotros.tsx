@@ -1,5 +1,14 @@
 "use client";
+import { useEffect, useState } from "react";
+import { leerConsentimiento } from "./CookieBanner";
 export default function SobreNosotros() {
+  const [videoCargado, setVideoCargado] = useState(false);
+  useEffect(() => {
+    const sync = () => { if (leerConsentimiento() === "aceptar") setVideoCargado(true); };
+    sync();
+    window.addEventListener("cookie-consent-change", sync);
+    return () => window.removeEventListener("cookie-consent-change", sync);
+  }, []);
   return (
     <section
       id="sobre-nosotros"
@@ -78,15 +87,29 @@ export default function SobreNosotros() {
               aspectRatio: "16/9",
             }}
           >
-            <iframe
-              width="100%"
-              height="100%"
-              src="https://www.youtube.com/embed/26Qx2EJ2R2o"
-              title="Entre Peques"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
+            {videoCargado ? (
+              <iframe
+                width="100%"
+                height="100%"
+                src="https://www.youtube-nocookie.com/embed/26Qx2EJ2R2o"
+                title="Entre Peques"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            ) : (
+              <div style={{ width: "100%", height: "100%", backgroundColor: "#6a8cb8", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "12px", padding: "16px", textAlign: "center" }}>
+                <button
+                  onClick={() => setVideoCargado(true)}
+                  style={{ backgroundColor: "#efd57a", color: "#000", fontFamily: "'MoreSugar', cursive", fontSize: "1.2rem", padding: "12px 28px", borderRadius: "50px", border: "none", cursor: "pointer", boxShadow: "0 4px 0px #c9a800" }}
+                >
+                  ▶ Cargar vídeo
+                </button>
+                <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "0.8rem", color: "#fff", margin: 0 }}>
+                  Al cargarlo, YouTube puede tratar datos y usar cookies. <a href="/cookies" style={{ color: "#fff" }}>Más info</a>
+                </p>
+              </div>
+            )}
           </div>
         </div>
 
