@@ -32,7 +32,7 @@ export default function Privacidad() {
 
       <h2>4. Conservación</h2>
       <p>
-        Conservaremos tus datos mientras sea necesario para atender tu solicitud y, después, durante los plazos legales aplicables. Los datos de solicitudes que no lleguen a ser un servicio se eliminarán en un plazo máximo de [COMPLETAR: por ejemplo, 12 meses].
+        Conservaremos tus datos mientras sea necesario para atender tu solicitud y, después, durante los plazos legales aplicables. Los datos de solicitudes que no lleguen a ser un servicio se eliminarán en un plazo máximo de 6 meses.
       </p>
 
       <h2>5. Destinatarios y encargados del tratamiento</h2>
@@ -48,7 +48,7 @@ export default function Privacidad() {
 
       <h2>6. Tus derechos</h2>
       <p>
-        Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a [COMPLETAR: email], indicando el derecho que quieres ejercer. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).
+        Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a entrepeques.vlc@gmail.com, indicando el derecho que quieres ejercer. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).
       </p>
 
       <h2>7. Menores</h2>
