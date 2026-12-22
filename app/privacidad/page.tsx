@@ -14,15 +14,8 @@ export default function Privacidad() {
       </ul>
 
       <h2>2. Datos que recogemos</h2>
-      <p>A través del formulario de contacto recogemos los datos que nos facilitas voluntariamente:</p>
-      <ul>
-        <li>Nombre</li>
-        <li>Servicio de interés y pack de referencia</li>
-        <li>Fecha del evento (opcional)</li>
-        <li>Mensaje (opcional)</li>
-      </ul>
       <p>
-        Si te pones en contacto por WhatsApp, el mensaje se genera con esos mismos datos y se envía a través de WhatsApp, que tiene su propia política de privacidad. Si más adelante contratas un servicio, podremos tratar datos adicionales necesarios para prestarlo (por ejemplo, teléfono, email, dirección y datos del evento).
+        Esta web no tiene formularios propios ni almacena datos de los visitantes. Si quieres solicitar un presupuesto, el botón «Solicitar presupuesto» te lleva a un formulario de Google Forms, donde nos facilitas voluntariamente los datos que allí se te piden. También puedes escribirnos por WhatsApp o Instagram, en cuyo caso tratamos los datos que nos envíes por esos canales (por ejemplo, tu nombre, tu número de teléfono y el contenido del mensaje). Si más adelante contratas un servicio, podremos tratar datos adicionales necesarios para prestarlo (por ejemplo, dirección y datos del evento).
       </p>
 
       <h2>3. Finalidad y base jurídica</h2>
@@ -39,18 +32,18 @@ export default function Privacidad() {
 
       <h2>4. Conservación</h2>
       <p>
-        Conservaremos tus datos mientras sea necesario para atender tu solicitud y, después, durante los plazos legales aplicables. Los datos de solicitudes que no lleguen a ser un servicio se eliminarán en un plazo máximo de 6 meses.
+        Conservaremos tus datos mientras sea necesario para atender tu solicitud y, después, durante los plazos legales aplicables. Los datos de solicitudes que no lleguen a ser un servicio se eliminarán en un plazo máximo de [COMPLETAR: por ejemplo, 12 meses].
       </p>
 
       <h2>5. Destinatarios y encargados del tratamiento</h2>
       <p>No cedemos tus datos a terceros salvo obligación legal. Para prestar el servicio utilizamos proveedores que actúan como encargados del tratamiento:</p>
       <ul>
-        <li>Supabase (base de datos y alojamiento de los datos).</li>
+        <li>Google (Google Forms, donde se recogen y almacenan las respuestas del formulario).</li>
         <li>Vercel (alojamiento de la web y, solo si aceptas, analítica de visitas).</li>
-        <li>Meta/WhatsApp, si decides contactar por WhatsApp.</li>
+        <li>Meta (WhatsApp e Instagram), si decides contactar por esos canales.</li>
       </ul>
       <p>
-        Alguno de estos proveedores puede tratar datos fuera del Espacio Económico Europeo con las garantías previstas en el RGPD (como cláusulas contractuales tipo). [COMPLETAR/VERIFICAR: región en la que está alojado tu proyecto de Supabase].
+        Alguno de estos proveedores puede tratar datos fuera del Espacio Económico Europeo con las garantías previstas en el RGPD (como cláusulas contractuales tipo).
       </p>
 
       <h2>6. Tus derechos</h2>

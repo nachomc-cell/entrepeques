@@ -1,27 +1,35 @@
-"use client";
-import { useState } from "react";
-import { supabase } from "@/lib/supabase";
+const tarjeta = {
+  backgroundColor: "#fff",
+  border: "2px solid #f0e8e0",
+  borderRadius: "16px",
+  padding: "20px 16px",
+  textAlign: "center",
+  textDecoration: "none",
+  display: "flex",
+  flexDirection: "column",
+  alignItems: "center",
+  gap: "4px",
+  boxShadow: "0 2px 12px rgba(0,0,0,0.05)",
+} as const;
+
+const etiqueta = {
+  fontFamily: "'Quicksand', sans-serif",
+  fontWeight: 600,
+  fontSize: "0.8rem",
+  color: "#888",
+  textTransform: "uppercase",
+  letterSpacing: "0.5px",
+} as const;
+
+const valor = {
+  fontFamily: "'Quicksand', sans-serif",
+  fontWeight: 700,
+  fontSize: "1rem",
+  color: "#6a8cb8",
+  wordBreak: "break-all",
+} as const;
 
 export default function Contacto() {
-  const [servicio, setServicio] = useState("");
-  const [pack, setPack] = useState("");
-  const [nombre, setNombre] = useState("");
-  const [fecha, setFecha] = useState("");
-  const [mensaje, setMensaje] = useState("");
-
-  const handleWhatsApp = async () => {
-    await supabase.from("contactos").insert({
-      nombre,
-      servicio,
-      pack: pack || null,
-      fecha_evento: fecha || null,
-      mensaje: mensaje || null,
-    });
-    const texto = `Hola Entre Peques! Me llamo ${nombre} y me interesa el servicio de *${servicio}*.${pack ? `\nPack de referencia: *${pack}*.` : ""}${fecha ? `\nFecha del evento: *${fecha}*.` : ""}\n${mensaje ? `\n${mensaje}` : ""}`;
-    const url = `https://wa.me/34611577230?text=${encodeURIComponent(texto)}`;
-    window.open(url, "_blank");
-  };
-
   return (
     <section
       id="contacto"
@@ -30,14 +38,12 @@ export default function Contacto() {
         padding: "80px 24px 60px",
       }}
     >
-      <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-
+      <div style={{ maxWidth: "640px", margin: "0 auto", textAlign: "center" }}>
         <h2
           style={{
             fontFamily: "'MoreSugar', cursive",
             fontSize: "clamp(2rem, 4vw, 3rem)",
             fontWeight: 400,
-            textAlign: "center",
             marginBottom: "16px",
             color: "#6a8cb8",
           }}
@@ -45,166 +51,55 @@ export default function Contacto() {
           Contacto
         </h2>
 
-        {/* Redes sociales */}
-        <div style={{ textAlign: "center", marginBottom: "40px" }}>
-          <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "1rem", color: "#444", marginBottom: "6px" }}>
-            Encuéntranos en nuestras redes sociales:
-          </p>
-          <a href="https://www.instagram.com/entrepeques.vlc" target="_blank" rel="noopener noreferrer" style={{ fontFamily: "'MoreSugar', cursive", fontSize: "1.3rem", color: "#6a8cb8", marginBottom: "12px", display: "block", textDecoration: "none" }}>@entrepeques.vlc</a>
-          <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 600, fontSize: "1rem", color: "#444" }}>
-            ¡Contáctanos por WhatsApp! 📱
-          </p>
-        </div>
+        <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "1rem", lineHeight: 1.7, color: "#444", margin: "0 auto 28px", maxWidth: "480px" }}>
+          Cuéntanos qué necesitas y te responderemos con un presupuesto personalizado, sin compromiso.
+        </p>
 
-        {/* Formulario */}
-        <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
+        {/* Botón al formulario de Google */}
+        <a
+          href="https://forms.gle/kKab38ijZJDmqUXt7"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            backgroundColor: "#efd57a",
+            color: "#000",
+            fontFamily: "'MoreSugar', cursive",
+            fontSize: "1.2rem",
+            fontWeight: 400,
+            padding: "16px 40px",
+            borderRadius: "50px",
+            textDecoration: "none",
+            display: "inline-block",
+            boxShadow: "0 4px 0px #c9a800",
+          }}
+        >
+          Solicitar presupuesto
+        </a>
+        <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "0.8rem", color: "#666", margin: "14px 0 44px" }}>
+          Al rellenar el formulario aceptas nuestra <a href="/privacidad" style={{ color: "#6a8cb8" }}>política de privacidad</a>.
+        </p>
 
-          {/* Nombre */}
-          <div>
-            <label style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 600, fontSize: "0.95rem", color: "#333", display: "block", marginBottom: "8px" }}>
-              Nombre y apellidos
-            </label>
-            <input
-              type="text"
-              onChange={(e) => setNombre(e.target.value)}
-              style={{
-                width: "100%",
-                padding: "12px 16px",
-                borderRadius: "12px",
-                border: "2px solid #e8e0d8",
-                fontFamily: "'Quicksand', sans-serif",
-                fontSize: "0.95rem",
-                backgroundColor: "#fff",
-                outline: "none",
-              }}
-            />
-          </div>
-
-          {/* Servicio */}
-          <div>
-            <label style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 600, fontSize: "0.95rem", color: "#333", display: "block", marginBottom: "8px" }}>
-              Servicio
-            </label>
-            {["Babysitting", "Organización de cumpleaños"].map((s) => (
-              <div
-                key={s}
-                onClick={() => { setServicio(s); setPack(""); }}
-                style={{
-                  padding: "12px 16px",
-                  borderRadius: "12px",
-                  border: `2px solid ${servicio === s ? "#6a8cb8" : "#e8e0d8"}`,
-                  backgroundColor: servicio === s ? "#eef3fa" : "#fff",
-                  fontFamily: "'Quicksand', sans-serif",
-                  fontWeight: 500,
-                  fontSize: "0.95rem",
-                  color: servicio === s ? "#6a8cb8" : "#444",
-                  cursor: "pointer",
-                  marginBottom: "8px",
-                  transition: "all 0.2s",
-                }}
-              >
-                {s}
-              </div>
-            ))}
-          </div>
-
-          {/* Packs — solo si cumpleaños */}
-          {servicio === "Organización de cumpleaños" && (
-            <div>
-              <label style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 600, fontSize: "0.95rem", color: "#333", display: "block", marginBottom: "8px" }}>
-                Paquete de referencia
-              </label>
-              {["Pack básico", "Pack completo", "Pack temático"].map((p) => (
-                <div
-                  key={p}
-                  onClick={() => setPack(p)}
-                  style={{
-                    padding: "12px 16px",
-                    borderRadius: "12px",
-                    border: `2px solid ${pack === p ? "#6a8cb8" : "#e8e0d8"}`,
-                    backgroundColor: pack === p ? "#eef3fa" : "#fff",
-                    fontFamily: "'Quicksand', sans-serif",
-                    fontWeight: 500,
-                    fontSize: "0.95rem",
-                    color: pack === p ? "#6a8cb8" : "#444",
-                    cursor: "pointer",
-                    marginBottom: "8px",
-                    transition: "all 0.2s",
-                  }}
-                >
-                  {p}
-                </div>
-              ))}
-            </div>
-          )}
-
-          {/* Fecha */}
-          <div>
-            <label style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 600, fontSize: "0.95rem", color: "#333", display: "block", marginBottom: "8px" }}>
-              Fecha del evento
-            </label>
-            <input
-              type="date"
-              onChange={(e) => setFecha(e.target.value)}
-              style={{
-                width: "100%",
-                padding: "12px 16px",
-                borderRadius: "12px",
-                border: "2px solid #e8e0d8",
-                fontFamily: "'Quicksand', sans-serif",
-                fontSize: "0.95rem",
-                backgroundColor: "#fff",
-                outline: "none",
-              }}
-            />
-          </div>
-
-          {/* Mensaje */}
-          <div>
-            <label style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 600, fontSize: "0.95rem", color: "#333", display: "block", marginBottom: "8px" }}>
-              Cuéntanos algo más...
-            </label>
-            <textarea
-              rows={4}
-              onChange={(e) => setMensaje(e.target.value)}
-              style={{
-                width: "100%",
-                padding: "12px 16px",
-                borderRadius: "12px",
-                border: "2px solid #e8e0d8",
-                fontFamily: "'Quicksand', sans-serif",
-                fontSize: "0.95rem",
-                backgroundColor: "#fff",
-                outline: "none",
-                resize: "vertical",
-              }}
-            />
-          </div>
-
-          <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 500, fontSize: "0.8rem", color: "#666", textAlign: "center", margin: 0 }}>
-            Al solicitar presupuesto aceptas nuestra <a href="/privacidad" style={{ color: "#6a8cb8" }}>política de privacidad</a>.
-          </p>
-
-          {/* Botón */}
-          <button
-            onClick={handleWhatsApp}
-            style={{
-              backgroundColor: "#efd57a",
-              color: "#000",
-              fontFamily: "'MoreSugar', cursive",
-              fontSize: "1.2rem",
-              fontWeight: 400,
-              padding: "16px",
-              borderRadius: "50px",
-              border: "none",
-              cursor: "pointer",
-              width: "100%",
-              boxShadow: "0 4px 0px #c9a800",
-            }}
+        {/* Otras vías de contacto */}
+        <p style={{ fontFamily: "'Quicksand', sans-serif", fontWeight: 600, fontSize: "0.95rem", color: "#444", marginBottom: "16px" }}>
+          También puedes escribirnos:
+        </p>
+        <div className="contact-cards" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
+          <a
+            href="mailto:entrepeques.vlc@gmail.com?subject=Solicitud%20de%20presupuesto"
+            style={tarjeta}
           >
-            Solicitar presupuesto
-          </button>
-
+            <span style={etiqueta}>Correo</span>
+            <span style={valor}>entrepeques.vlc@gmail.com</span>
+          </a>
+          <a
+            href="https://www.instagram.com/entrepeques.vlc"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={tarjeta}
+          >
+            <span style={etiqueta}>Instagram</span>
+            <span style={valor}>@entrepeques.vlc</span>
+          </a>
         </div>
       </div>
     </section>

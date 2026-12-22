@@ -35,7 +35,7 @@ export default function AvisoLegal() {
 
       <h2>5. Responsabilidad</h2>
       <p>
-        El titular procura que la información sea correcta y actual, pero no garantiza la ausencia de errores ni la disponibilidad continua del sitio. Los packs de cumpleaños mostrados son orientativos; el presupuesto se personaliza en cada caso. El sitio puede contener enlaces a webs de terceros (por ejemplo, Instagram, YouTube o WhatsApp) sobre cuyo contenido el titular no tiene control.
+        El titular procura que la información sea correcta y actual, pero no garantiza la ausencia de errores ni la disponibilidad continua del sitio. Los packs de cumpleaños mostrados son orientativos; el presupuesto se personaliza en cada caso. El sitio puede contener enlaces a webs de terceros (por ejemplo, Instagram, YouTube, WhatsApp o Google Forms) sobre cuyo contenido el titular no tiene control.
       </p>
 
       <h2>6. Protección de datos y cookies</h2>

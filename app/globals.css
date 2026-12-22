@@ -118,3 +118,8 @@ body {
     padding: 2px 0 !important;
   }
 }
+@media (max-width: 600px) {
+  .contact-cards {
+    grid-template-columns: 1fr !important;
+  }
+}
