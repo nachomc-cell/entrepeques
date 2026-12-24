@@ -103,7 +103,8 @@ body {
   }
 
   section {
-    overflow-x: hidden !important;
+    /* clip y no hidden: hidden crea un scroll interno que puede atrapar el gesto */
+    overflow-x: clip !important;
   }
 
   .packs-grid {
