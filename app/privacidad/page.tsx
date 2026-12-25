@@ -1,6 +1,10 @@
 import LegalLayout from "@/components/LegalLayout";
 
-export const metadata = { title: "Política de privacidad · Entre Peques" };
+export const metadata = {
+  title: "Política de privacidad · Entre Peques",
+  description: "Cómo trata Entre Peques los datos personales de las familias que nos contactan.",
+  alternates: { canonical: "/privacidad" },
+};
 
 export default function Privacidad() {
   return (

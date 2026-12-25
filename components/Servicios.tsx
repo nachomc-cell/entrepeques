@@ -43,7 +43,7 @@ export default function Servicios() {
                 color: "#96cd66",
               }}
             >
-              Babysitting
+              Babysitting en Valencia
             </h3>
             <p
               style={{
@@ -65,7 +65,7 @@ export default function Servicios() {
               height: "220px",
             }}
           >
-            <img src="/babysitting.webp" alt="Babysitting" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 73%" }} />
+            <img src="/babysitting.webp" alt="Servicio de babysitting de Entre Peques en Valencia" loading="lazy" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 73%" }} />
           </div>
         </div>
 
@@ -91,7 +91,7 @@ export default function Servicios() {
                 textAlign: "center",
               }}
             >
-              Organización de cumpleaños
+              Organización de cumpleaños infantiles en Valencia
             </h3>
             <p
               style={{
@@ -105,7 +105,7 @@ export default function Servicios() {
                 margin: "0 auto 36px",
               }}
             >
-              Conocemos el estrés que puede ser para las familias organizar un cumpleaños correctamente. Por ello, ofrecemos encargarnos de esa carga para las familias. Nuestro servicio de cumpleaños ofrece los siguientes packs orientativos como referencia. El presupuesto sigue siendo completamente personalizado a las necesidades del cliente .
+              Conocemos el estrés que puede ser para las familias organizar un cumpleaños correctamente. Por ello, ofrecemos encargarnos de esa carga para las familias. Nuestro servicio de cumpleaños ofrece los siguientes packs orientativos como referencia. El presupuesto sigue siendo completamente personalizado a las necesidades del cliente.
             </p>
           </div>
 

@@ -1,6 +1,10 @@
 import LegalLayout from "@/components/LegalLayout";
 
-export const metadata = { title: "Política de cookies · Entre Peques" };
+export const metadata = {
+  title: "Política de cookies · Entre Peques",
+  description: "Qué cookies y tecnologías similares usa la web de Entre Peques y cómo configurarlas.",
+  alternates: { canonical: "/cookies" },
+};
 
 export default function Cookies() {
   return (
@@ -27,7 +31,7 @@ export default function Cookies() {
 
       <h2>4. Fuentes tipográficas</h2>
       <p>
-        La web carga fuentes de Google Fonts. Esto no instala cookies, pero implica que tu navegador se conecta a servidores de Google y les comunica tu dirección IP.
+        Las fuentes tipográficas se sirven desde nuestra propia web. No instalan cookies ni conectan tu navegador con servidores de terceros.
       </p>
 
       <h2>5. Tu elección</h2>

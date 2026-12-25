@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import "./globals.css";
 import CookieBanner from "@/components/CookieBanner";
 import AnalyticsConsent from "@/components/AnalyticsConsent";
+import { DESCRIPCION, SITIO, TITULO } from "@/lib/sitio";
 
 export const metadata: Metadata = {
-  title: "Entre Peques",
-  description: "Ofrecemos servicios de cuidado infantil y actividades para niños, brindando tranquilidad a los padres mientras sus hijos se divierten.",
-  icons: {
-    icon: "/logo.png",
-  },
+  metadataBase: new URL(SITIO),
+  title: TITULO,
+  description: DESCRIPCION,
+  openGraph: { type: "website", locale: "es_ES", siteName: "Entre Peques" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

@@ -1,6 +1,10 @@
 import LegalLayout from "@/components/LegalLayout";
 
-export const metadata = { title: "Aviso legal · Entre Peques" };
+export const metadata = {
+  title: "Aviso legal · Entre Peques",
+  description: "Aviso legal y condiciones de uso de la web de Entre Peques.",
+  alternates: { canonical: "/aviso-legal" },
+};
 
 export default function AvisoLegal() {
   return (

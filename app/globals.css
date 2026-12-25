@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Baloo+2:wght@400;500;600;700;800&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -9,6 +7,15 @@
   src: url('/fonts/MoreSugar-Regular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Quicksand';
+  src: url('/fonts/Quicksand.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
 }
 
 :root {
@@ -34,10 +41,6 @@ body {
   color: #000000;
   font-family: 'Quicksand', sans-serif;
   font-weight: 500;
-}
-
-.font-title {
-  font-family: 'Baloo 2', cursive;
 }
 
 .font-body {
