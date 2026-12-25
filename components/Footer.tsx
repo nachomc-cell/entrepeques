@@ -18,7 +18,7 @@ export default function Footer() {
           color: "#666",
         }}
       >
-        © {new Date().getFullYear()} Entre Peques · Todos los derechos reservados · <a href="/aviso-legal" style={{ color: "#6a8cb8", textDecoration: "none" }}>Aviso legal</a> · <a href="/privacidad" style={{ color: "#6a8cb8", textDecoration: "none" }}>Privacidad</a> · <a href="/cookies" style={{ color: "#6a8cb8", textDecoration: "none" }}>Cookies</a> · <CookieSettingsLink /> · <a href="https://www.entre-peques.com" style={{ color: "#6a8cb8", textDecoration: "none" }}>Acceso interno</a>
+        © {new Date().getFullYear()} Entre Peques · Todos los derechos reservados · <a href="/aviso-legal" style={{ color: "#6a8cb8", textDecoration: "none" }}>Aviso legal</a> · <a href="/privacidad" style={{ color: "#6a8cb8", textDecoration: "none" }}>Privacidad</a> · <a href="/cookies" style={{ color: "#6a8cb8", textDecoration: "none" }}>Cookies</a> · <CookieSettingsLink /> · <a href="https://interno.entre-peques.com" style={{ color: "#6a8cb8", textDecoration: "none" }}>Acceso interno</a>
       </p>
     </footer>
   );
