@@ -17,7 +17,7 @@ export default function AvisoLegal() {
         <li>Titular: Upbeat Modus SL.</li>
         <li>NIF/CIF: B98640741</li>
         <li>Domicilio: Carrer Fundador, 8, 5, 46110 Valencia</li>
-        <li>Correo electrónico: entrepeques.vlc@gmail.com</li>
+        <li>Correo electrónico: correo@entre-peques.com</li>
         <li>Teléfono / WhatsApp: +34 611 57 72 30</li>
         <li>Sitio web: www.entre-peques.com</li>
       </ul>

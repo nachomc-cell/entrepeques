@@ -14,7 +14,7 @@ export default function Privacidad() {
         <li>Responsable: Upbeat Modus SL.</li>
         <li>NIF/CIF: B98640741</li>
         <li>Domicilio: Carrer Fundador, 8, 5, 46110 Valencia</li>
-        <li>Correo electrónico de contacto: entrepeques.vlc@gmail.com</li>
+        <li>Correo electrónico de contacto: correo@entre-peques.com</li>
       </ul>
 
       <h2>2. Datos que recogemos</h2>
@@ -54,7 +54,7 @@ export default function Privacidad() {
 
       <h2>6. Tus derechos</h2>
       <p>
-        Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a entrepeques.vlc@gmail.com, indicando el derecho que quieres ejercer. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).
+        Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a correo@entre-peques.com, indicando el derecho que quieres ejercer. También puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).
       </p>
 
       <h2>7. Menores</h2>

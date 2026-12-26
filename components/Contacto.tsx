@@ -85,11 +85,11 @@ export default function Contacto() {
         </p>
         <div className="contact-cards" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
           <a
-            href="mailto:entrepeques.vlc@gmail.com?subject=Solicitud%20de%20presupuesto"
+            href="mailto:carla@entre-peques.com?subject=Solicitud%20de%20presupuesto"
             style={tarjeta}
           >
             <span style={etiqueta}>Correo</span>
-            <span style={valor}>entrepeques.vlc@gmail.com</span>
+            <span style={valor}>carla@entre-peques.com</span>
           </a>
           <a
             href="https://www.instagram.com/entrepeques.vlc"

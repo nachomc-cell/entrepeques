@@ -27,7 +27,7 @@ const ficha = {
       url: `${SITIO}/`,
       logo: `${SITIO}/logo.png`,
       description: DESCRIPCION,
-      email: "entrepeques.vlc@gmail.com",
+      email: "correo@entre-peques.com",
       areaServed: valencia,
       sameAs: ["https://www.instagram.com/entrepeques.vlc"],
       makesOffer: [servicio("Babysitting"), servicio("Organización de cumpleaños infantiles")],
