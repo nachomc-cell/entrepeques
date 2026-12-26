@@ -19,7 +19,7 @@ export default function Privacidad() {
 
       <h2>2. Datos que recogemos</h2>
       <p>
-        Esta web no tiene formularios propios ni almacena datos de los visitantes. Si quieres solicitar un presupuesto, el botón «Solicitar presupuesto» te lleva a un formulario de Google Forms, donde nos facilitas voluntariamente los datos que allí se te piden. También puedes escribirnos por WhatsApp o Instagram, en cuyo caso tratamos los datos que nos envíes por esos canales (por ejemplo, tu nombre, tu número de teléfono y el contenido del mensaje). Si más adelante contratas un servicio, podremos tratar datos adicionales necesarios para prestarlo (por ejemplo, dirección y datos del evento).
+        Esta web no tiene formularios propios ni almacena datos de los visitantes. Si quieres solicitar un presupuesto, el botón «Solicitar presupuesto» te lleva a un formulario de Google Forms, donde nos facilitas voluntariamente los datos que allí se te piden. También puedes escribirnos por correo electrónico, WhatsApp o Instagram, en cuyo caso tratamos los datos que nos envíes por esos canales (por ejemplo, tu nombre, tu número de teléfono y el contenido del mensaje). Si más adelante contratas un servicio, podremos tratar datos adicionales necesarios para prestarlo (por ejemplo, dirección y datos del evento).
       </p>
 
       <h2>3. Finalidad y base jurídica</h2>
@@ -43,6 +43,8 @@ export default function Privacidad() {
       <p>No cedemos tus datos a terceros salvo obligación legal. Para prestar el servicio utilizamos proveedores que actúan como encargados del tratamiento:</p>
       <ul>
         <li>Google (Google Forms, donde se recogen y almacenan las respuestas del formulario).</li>
+        <li>Resend (envío y recepción de nuestros correos electrónicos).</li>
+        <li>Supabase (base de datos donde guardamos las solicitudes, los correos y los datos de los servicios).</li>
         <li>Vercel (alojamiento de la web y, solo si aceptas, analítica de visitas).</li>
         <li>Meta (WhatsApp e Instagram), si decides contactar por esos canales.</li>
       </ul>
